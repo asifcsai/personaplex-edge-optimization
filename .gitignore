@@ -1,0 +1,12 @@
+*.pt
+*.safetensors
+*.wav
+*.zip
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+output.json
+moshi/build/
+*.bak
